@@ -1,15 +1,3 @@
-<img align="left" src="https://github.com/goktrk/goktrk/blob/1216225159e5638b0829a201b4f9e80571ea9ace/assets/darksouls_art.gif" width="150">
-
-<br>
-
-<h3 style="text-align:center;">Hi there!</h3>
-
-Let me introduce myself! 👋 I’m Göktürk aka @goktrk. 👀 I’m interested in problem solving, coding, and working in a collaborative environment.🌱 I’m currently developing/improving my python, SQL, R, Machine Learning skills. 💞️ I’m looking to collaborate with anyone who has a project or needs help #OpenToWork! 💬 Ask me about coding, databases or any math/science related topics!
-
-<br>
-
-> Shortly, check me out!
-
 ### Who Am I?
 
 ```python
